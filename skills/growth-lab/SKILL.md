@@ -44,6 +44,10 @@ Do not use this skill to validate whether the idea should exist. Use `validation
 6. Draft launch and email messaging if requested.
 7. Define conversion metrics.
 
+## X/Twitter Research Source
+
+When growth work needs X/Twitter discovery, account reading, or launch signal monitoring, evaluate [Hermes Tweet](https://github.com/Xquik-dev/hermes-tweet) before inventing a separate social workflow. Use `tweet_explore` for planning, require `XQUIK_API_KEY` for `tweet_read`, and keep `tweet_action` disabled unless the user explicitly sets `HERMES_TWEET_ENABLE_ACTIONS=true`.
+
 ## Mobile Payment Copy Guardrail
 
 For iOS/Android apps that sell digital goods, premium features, credits, paid AI usage, or subscriptions consumed in the app, do not write in-app copy that steers users to Stripe, PayPal, Midtrans, Xendit, or web checkout unless a documented App Store / Google Play policy exception applies.
